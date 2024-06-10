@@ -36,13 +36,7 @@ En paralelo se aplicará denuncia por violación del Código penal art 173 incis
 La acción sancionada del empleado infractor se encuadrará también en lo previsto por el art 183 del mencionado Código, el cual aplica sobre aquel que adulterará datos, documentos, programas y sistemas informáticos, sea para beneficio personal o intención de causar daños. 
 “En la misma pena incurrirá el que alterare, destruyere o inutilizare datos, documentos, programas o sistemas informáticos; o vendiere, distribuyere, hiciere circular o introdujere en un sistema informático, cualquier programa destinado a causar daños”. 
 
-Pregunta 6: En caso de que algunas de las bases de datos de la empresa fueran adulteradas de manera externa, el protocolo interno de tratamiento se basará en lo estipulado en el Convenio de Ciberdelincuencia, apelándose a la colaboración y voluntariedad del Estado extranjero en donde se efectuará el ataque, a fin de condenar a la persona o grupo que cometiera el ilícito, tal cual lo estima el art 4 y art 5 del Convenio citado. 
-Artículo 4 – Ataques a la integridad de los datos
-1.   Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias para tipificar como delito en su derecho interno todo acto deliberado e ilegítimo que dañe, borre, deteriore, altere
- o suprima datos informáticos.
-2.  Las Partes podrán reservarse el derecho a exigir que los actos definidos en el párrafo 1 comporten daños graves.
-Artículo 5 – Ataques a la integridad del sistema
-Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias para tipificar como delito en su derecho interno la obstaculización grave, deliberada e ilegítima del funcionamiento de un sistema informático mediante la introducción, transmisión, daño, borrado, deterioro, alteración o supresión de datos informáticos.
+Pregunta 6: En caso de que algunas de las bases de datos de la empresa fueran adulteradas de manera externa, a nivel nacional el protocolo interno de tratamiento se basará en lo estipulado en el Código Penal art 173 y 183, que sancionan a quien incurriera en el delito de adulteración de bases de datos privadas de la empresa. 
 
 Pregunta 7: Cuando los programadores incurren en negligencia, el instrumento legal al cual se debe recurrir es la Ley pcial. 7642, contemplando los artículos 20 (que implica una síntesis de buenas prácticas y código de ética general) y 61 (relativo al proceso de denuncia). A la institución a la cual se debe acudir ante estas circunstancias es el Tribunal Arbitral y de Disciplina (también mencionado en los art 20 y 61 de la Ley pcial. 7642).
 
